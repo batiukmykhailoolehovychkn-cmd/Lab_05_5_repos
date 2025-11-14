@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\Lab_05_5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64B9AFBB-4978-617B-1E60-1C60E31A3D10}|UnitTest_Lab_05_5\\UnitTest_Lab_05_5.vcxproj|C:\\Users\\User\\source\\repos\\Lab_05_5\\UnitTest_Lab_05_5\\UnitTest_Lab_05_5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{64B9AFBB-4978-617B-1E60-1C60E31A3D10}|UnitTest_Lab_05_5\\UnitTest_Lab_05_5.vcxproj|solutionrelative:UnitTest_Lab_05_5\\UnitTest_Lab_05_5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D48AA905-1AC6-43E8-A8C2-31F6651FEF71}|Lab_05_5\\Lab_05_5.vcxproj|C:\\Users\\User\\source\\repos\\Lab_05_5\\Lab_05_5\\Lab_05_5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D48AA905-1AC6-43E8-A8C2-31F6651FEF71}|Lab_05_5\\Lab_05_5.vcxproj|solutionrelative:Lab_05_5\\Lab_05_5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest_Lab_05_5.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Lab_05_5\\UnitTest_Lab_05_5\\UnitTest_Lab_05_5.cpp",
+              "RelativeDocumentMoniker": "UnitTest_Lab_05_5\\UnitTest_Lab_05_5.cpp",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Lab_05_5\\UnitTest_Lab_05_5\\UnitTest_Lab_05_5.cpp",
+              "RelativeToolTip": "UnitTest_Lab_05_5\\UnitTest_Lab_05_5.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-14T14:46:50.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Lab_05_5.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Lab_05_5\\Lab_05_5\\Lab_05_5.cpp",
+              "RelativeDocumentMoniker": "Lab_05_5\\Lab_05_5.cpp",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Lab_05_5\\Lab_05_5\\Lab_05_5.cpp",
+              "RelativeToolTip": "Lab_05_5\\Lab_05_5.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-14T12:33:08.776Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
